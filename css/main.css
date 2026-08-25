@@ -1,0 +1,173 @@
+@charset "UTF-8";
+
+/* 상단 메인 슬라이더 */
+.slider-section {
+  width: 100%;
+  background-color: #f7f6f2;
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-container {
+  max-width: 1920px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slider-link {
+  display: block;
+  width: 100%;
+}
+
+.slider-banner-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.slider-dots .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slider-dots .dot.active {
+  width: 24px;
+  border-radius: 4px;
+  background: #111;
+}
+
+/* 섹션 1, 2 그리드 (4열) */
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* 중간 프로모션 띠배너 */
+.promo-banner {
+  display: block;
+  max-width: 1200px;
+  margin: 40px auto;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.promo-banner img {
+  width: 100%;
+}
+
+/* 섹션 3: 선물 기획 세트 */
+.gift-wrap {
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.gift-main {
+  flex: 1.35;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.gift-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gift-sub-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.gift-sub-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.gift-sub-card .img-box {
+  width: 58%;
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.gift-sub-card .img-box img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.gift-sub-card .info-box h4 {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  white-space: pre-line;
+}
+
+.gift-sub-card .info-box h5 {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* 섹션 4: 스페셜 과일 */
+.md-header {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;    /* 3번 섹션과의 추가 간격 확보 */
+  margin-bottom: 30px;
+}
+
+.md-header .banner-img {
+  flex: 1.4;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.md-header .banner-img img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.md-header .banner-text p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.md-header .banner-text h2 {
+  font-size: 30px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.md-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}

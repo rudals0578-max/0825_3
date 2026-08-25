@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마담주 마켓</title>
+  <link href="css/reset.css" rel="stylesheet">
+  <link href="css/common.css" rel="stylesheet">
+  <link href="css/sub.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- [1] 상단 헤더 -->
+<header class="site-header">
+  <div class="header-top">
+
+    <!-- 정중앙 로고 -->
+    <div class="header-center">
+      <a href="#" class="logo">
+        <img src="img/05_logo/logo.png" alt="마담주 로고" />
+      </a>
+    </div>
+
+    <!-- 우측 상단 유저 메뉴 & 검색 -->
+    <div class="header-right">
+      <div class="top-row">
+        <span class="badge-event">신규회원 5,000원 지급!</span>
+        <a href="#">회원가입</a>
+        <span>|</span>
+        <a href="#">로그인</a>
+      </div>
+      <div class="bottom-row">
+        <div class="search-box">
+          <span class="search-num">3</span>
+          <input type="text" placeholder="갈치조림" />
+          <button type="button" class="btn-search">🔍</button>
+        </div>
+        <a href="#" class="btn-cart">🛒</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 하단 메뉴바 (햄버거 좌측 고정 + 메뉴 중앙 정렬) -->
+  <nav class="gnb-wrap">
+    <span class="btn-hamburger">☰</span>
+    <ul class="gnb-menu">
+      <li><a href="#">마담주선물</a></li>
+      <li><a href="#">마켓</a></li>
+      <li><a href="#">특가</a></li>
+      <li><a href="#">정육/수산</a></li>
+      <li><a href="#">기업/단체</a></li>
+    </ul>
+  </nav>
+</header>
+<div id= "sub">
+<main id="sub" class="detail-container">
+  <!-- 상단 상품 구매 영역 (좌: 이미지 갤러리 / 우: 상품 주문 정보) -->
+  <section class="product-top-wrap">
+    
+    <!-- [좌측] 갤러리 영역 -->
+  <div class="product-gallery">
+  <div class="main-img-box">
+    <img id="mainProductImg" src="img/06_sub/sub01.webp" alt="팝핑캔디 핑크 딱복">
+  </div>
+  <div class="thumb-list">
+    <img class="thumb active" src="img/06_sub/sub01.webp" alt="썸네일1" onmouseover="changeMainImg(this.src, this)">
+    <img class="thumb" src="img/06_sub/sub02.webp" alt="썸네일2" onmouseover="changeMainImg(this.src, this)">
+    <img class="thumb" src="img/06_sub/sub03.webp" alt="썸네일3" onmouseover="changeMainImg(this.src, this)">
+    <img class="thumb" src="img/06_sub/sub04.webp" alt="썸네일4" onmouseover="changeMainImg(this.src, this)">
+  </div>
+</div>
+
+    <!-- [우측] 주문 정보 및 버튼 영역 -->
+    <div class="product-info-form">
+      <!-- 상품명 및 공유/찜 -->
+      <div class="title-row">
+        <h1 class="prod-title">
+          팝핑캔디 핑크 딱복 
+          <span class="badge-sale">SALE</span>
+        </h1>
+        <div class="action-icons">
+          <button type="button" class="btn-icon" title="공유">🔗</button>
+          <button type="button" class="btn-like" title="찜하기">🤍 11</button>
+        </div>
+      </div>
+
+      <!-- 가격 영역 -->
+      <div class="price-box">
+        <del class="orig-price">26,500원</del>
+        <div class="calc-price">
+          <span class="rate">20%</span>
+          <strong class="price">21,200</strong><span class="unit">원</span>
+        </div>
+      </div>
+
+      <!-- 품목 / 중량 스펙 -->
+      <div class="spec-info">
+        <div class="spec-row">
+          <span class="label">품목:</span>
+          <span class="val">팝핑캔디 핑크 딱복</span>
+        </div>
+        <div class="spec-row">
+          <span class="label">중량:</span>
+          <span class="val">1.5kg내외 / 3kg내외</span>
+        </div>
+      </div>
+
+      <!-- 적립 / 배송 메타 정보 -->
+      <div class="meta-info">
+        <div class="meta-row">
+          <span class="label">적립</span>
+          <span class="val">212 포인트 적립예정 ⓘ</span>
+        </div>
+        <div class="meta-row">
+          <span class="label">배송</span>
+          <div class="val">
+            택배 · 기본 4,000원 · 도서산간 배송비 ⓘ<br>
+            <strong>80,000원 이상 구매 시 무료배송</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- 옵션 선택 박스 -->
+      <div class="option-select-wrap">
+        <div class="select-group">
+          <label>배송 방법 선택 *</label>
+          <select>
+            <option value="">배송 방법 선택 (필수)</option>
+            <option value="normal">일반 택배 배송</option>
+            <option value="today">오늘 도착 당일 배송</option>
+          </select>
+        </div>
+
+        <div class="select-group">
+          <label>팝핑캔디 핑크 딱복 *</label>
+          <select>
+            <option value="">팝핑캔디 핑크 딱복 (필수)</option>
+            <option value="1.5">1.5kg 내외 (+0원)</option>
+            <option value="3.0">3.0kg 내외 (+18,000원)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 카톡 플친 혜택 바 -->
+      <a href="#" class="kakao-benefit-bar">
+        카톡 플친만 주는 혜택! 💛 지금 바로 누려보세요! &gt;
+      </a>
+
+      <!-- 1차 구매 버튼 그룹 -->
+      <div class="btn-group-primary">
+        <button type="button" class="btn-buy">구매하기</button>
+        <button type="button" class="btn-gift">🎁 선물하기</button>
+        <button type="button" class="btn-cart-prod">장바구니</button>
+      </div>
+
+      <!-- 2차 카카오페이 / 부가 액션 버튼 -->
+      <div class="btn-group-secondary">
+        <button type="button" class="btn-kakao-pay">
+          <span class="kakao-icon">💬</span> 간편구매
+        </button>
+        <button type="button" class="btn-kakao-ch">Ch+</button>
+        <button type="button" class="btn-wish">찜</button>
+      </div>
+    </div>
+
+  </section>
+</main>
+</div>
+ <!-- [3] 포토 리뷰 요약 영역 -->
+    <div class="photo-review-section">
+      <div class="review-header">
+        <div class="rating-title">★ 4.8 · 리뷰 941개</div>
+        <a href="#" class="btn-all-review">전체보기 &gt;</a>
+      </div>
+
+      <div class="review-highlight-badge">
+        ❤️ 구매자의 <strong class="green-txt">97%</strong>가 만족한 상품이에요
+      </div>
+
+      <div class="photo-gallery-row">
+        <div class="photo-thumb"><img src="img/08_review/re01.webp" alt="리뷰1"></div>
+        <div class="photo-thumb"><img src="img/08_review/re02.webp" alt="리뷰2"></div>
+        <div class="photo-thumb"><video src="img/08_review/re03.mp4" autoplay loop muted playsinline></video></div>
+        <div class="photo-thumb"><img src="img/08_review/re04.webp" alt="리뷰4"></div>
+        <div class="photo-thumb"><video src="img/08_review/re05.mp4" autoplay loop muted playsinline></video></div>
+        <div class="photo-thumb"><img src="img/08_review/re06.webp" alt="리뷰6"></div>
+      </div>
+      <div class="review-policy">ⓘ 리뷰 정책 안내</div>
+    </div>
+
+    <!-- [4] 탭 네비게이션 (상세정보 / 구매평 / Q&A) -->
+    <div class="detail-tab-nav">
+      <button type="button" class="tab-btn active">상세정보</button>
+      <button type="button" class="tab-btn">구매평 <span class="count">(941)</span></button>
+      <button type="button" class="tab-btn">Q&A <span class="count">(17)</span></button>
+    </div>
+
+    <!-- [5] 상세 배송 안내 카드 -->
+    <div class="delivery-notice-card">
+      <div class="notice-left">
+        <div class="delivery-badge-tag">🚚 당일배송</div>
+        <div class="notice-desc">
+          <h4>월~토 낮 12시까지 주문하면 오늘 도착</h4>
+          <ul>
+            <li>* 서울, 경기, 인천 일부 지역 해당</li>
+            <li>* 당일 배송 주문량에 따라 안내 후 다른 배송 수단으로 대체될 수 있습니다.</li>
+            <li>* 간혹 당일/새벽배송 중 교통 및 기상 상황에 따라 지연, 배송사 사정 또는 주문폭주로 배송 일정이 변경될 수 있습니다.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="notice-right">
+        <div class="search-delivery-zone">
+          <input type="text" placeholder="당일배송 가능 지역 찾기" readonly />
+          <button type="button">🔍</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-detail-content">
+        <img src="img/07_info/info01.webp" alt="상품 상세 설명" />
+      </div>
+  </main>
+<!-- [4] 최하단 푸터 -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      
+      <!-- [왼쪽 영역] 고객센터 & 메뉴 링크 -->
+      <div class="footer-left">
+        <div class="footer-cs">고객센터 1544-0000 (평일 10:00 ~ 17:00 / 점심 12:00 ~ 13:00)</div>
+        <div class="footer-links">
+          <a href="#">회사소개</a>
+          <a href="#">이용약관</a>
+          <a href="#"><strong>개인정보처리방침</strong></a>
+          <a href="#">이용안내</a>
+        </div>
+      </div>
+
+      <!-- [오른쪽 영역] 상호명 4줄 -->
+      <div class="footer-right">
+        <div class="footer-info">
+          상호명: (주)마담주 | 대표: 홍길동 | 사업자등록번호: 000-00-00000<br>
+          통신판매업신고: 제2026-서울강남-0000호 | 주소: 서울특별시 강남구 테헤란로 123<br>
+          개인정보관리책임자: 마담주 (help@madamjoo.com)<br>
+          Copyright © MADAMJOO. All Rights Reserved.
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ========== 비동기 데이터 렌더링 스크립트 ========== -->
+<script src="js/main.js"> </script>
+<script src="js/premium.js"> </script>
+<script src="js/new.js"> </script>
+<script src="js/gift.js"> </script>
+<script src="js/special.js"> </script>
+<script src="js/sub.js"></script>
+</body>
+
+</html>

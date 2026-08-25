@@ -1,0 +1,22 @@
+[
+  {
+    "name": "마담주의 싱그러움, 유러피안 샐러드 셀렉션",
+    "main_img": "img/04_special/spe02.webp",
+    "price": 12900,
+    "is_free_shipping": true
+  },
+  {
+    "name": "아삭함 품은, 크런치 프릴아이스",
+    "main_img": "img/04_special/spe03.webp",
+    "price": 12900,
+    "original_price": 29900,
+    "is_free_shipping": true
+  },
+  {
+    "name": "깔끔한 베이직함, 프릴볼 이자벨",
+    "main_img": "img/04_special/spe04.webp",
+    "price": 12900,
+    "original_price": 29900,
+    "is_free_shipping": true
+  }
+]

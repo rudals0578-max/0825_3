@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "마담주의 행복 가득",
+    "price": 139500,
+    "original_price": 155000,
+    "discount_rate": 10,
+    "badge_red": "기획세트",
+    "is_sale": true,
+    "main_img": "img/01_premium/pre01.webp"
+  },
+  {
+    "id": 2,
+    "name": "고당도 선물세트",
+    "price": 99000,
+    "original_price": null,
+    "discount_rate": null,
+    "badge_red": null,
+    "is_sale": false,
+    "main_img": "img/01_premium/pre02.webp"
+  },
+  {
+    "id": 3,
+    "name": "2026 목;木 소반",
+    "price": 145000,
+    "original_price": null,
+    "discount_rate": null,
+    "badge_red": null,
+    "is_sale": false,
+    "main_img": "img/01_premium/pre03.webp"
+  },
+  {
+    "id": 4,
+    "name": "복숭아랑 망고할래 선물세트",
+    "price": 109000,
+    "original_price": null,
+    "discount_rate": null,
+    "badge_red": null,
+    "is_sale": false,
+    "main_img": "img/01_premium/pre04.webp"
+  }
+]

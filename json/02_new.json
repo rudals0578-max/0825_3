@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "시원한 과즙이 팡! 감다살 물풍선 거봉",
+    "price": 29500,
+    "original_price": null,
+    "discount_rate": null,
+    "banner_text": "그냥 거봉 아니고 최고봉",
+    "badge_blue": null,
+    "is_sale": false,
+    "is_soldout": false,
+    "main_img": "img/02_new/new01.webp"
+  },
+  {
+    "id": 2,
+    "name": "팝핑캔디 핑크 딱복",
+    "price": 21200,
+    "original_price": 26500,
+    "discount_rate": 20,
+    "banner_text": null,
+    "badge_blue": null,
+    "is_sale": true,
+    "is_soldout": false,
+    "main_img": "img/02_new/new02.webp"
+  },
+  {
+    "id": 3,
+    "name": "핑크빛 유혹 카라카라 오렌지",
+    "price": 15900,
+    "original_price": null,
+    "discount_rate": null,
+    "banner_text": "오래 기다리셨습니다",
+    "badge_blue": null,
+    "is_sale": false,
+    "is_soldout": true,
+    "main_img": "img/02_new/new03.webp"
+  },
+  {
+    "id": 4,
+    "name": "유명산지 루비 왕자두",
+    "price": 19500,
+    "original_price": null,
+    "discount_rate": null,
+    "banner_text": "식미와 밸런스가 일품",
+    "badge_blue": "여름자두의 꽃",
+    "is_sale": false,
+    "is_soldout": true,
+    "main_img": "img/02_new/new04.webp"
+  }
+]

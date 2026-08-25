@@ -1,0 +1,456 @@
+@charset "UTF-8";
+#sub {width: 100%; height: auto; margin: 0 auto;}
+/* 전체 상세 레이아웃 */
+.detail-container {
+  max-width: 1200px;
+  margin: 40px auto 80px;
+  padding: 0 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  color: #333;
+}
+
+/* 좌우 분할 그리드 */
+.product-top-wrap {
+  display: flex;
+  gap: 50px;
+}
+
+/* 1. 좌측 갤러리 */
+.product-gallery {
+  flex: 1.1;
+}
+
+.main-img-box {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.main-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* 4개 썸네일에 맞춘 너비 계산 */
+.thumb-list .thumb {
+  width: calc((100% - 30px) / 4);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  cursor: pointer;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.thumb-list .thumb.active,
+.thumb-list .thumb:hover {
+  border: 2px solid #58c000;
+}
+
+/* 2. 우측 폼 영역 */
+.product-info-form {
+  flex: 1;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prod-title {
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge-sale {
+  background-color: #ff4742;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+.action-icons {
+  display: flex;
+  gap: 8px;
+}
+
+.action-icons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+}
+
+/* 가격 */
+.price-box {
+  margin: 15px 0 20px;
+}
+
+.orig-price {
+  color: #999;
+  font-size: 15px;
+  display: block;
+}
+
+.calc-price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.calc-price .rate {
+  color: #ff334b;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.calc-price .price {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111;
+}
+
+.calc-price .unit {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* 스펙 & 메타 정보 */
+.spec-info {
+  border-top: 1px solid #f0f0f0;
+  padding: 16px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.spec-row .label {
+  font-weight: 600;
+  color: #444;
+  margin-right: 6px;
+}
+
+.meta-info {
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  padding: 16px 0;
+  font-size: 13px;
+}
+
+.meta-row {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.meta-row:last-child {
+  margin-bottom: 0;
+}
+
+.meta-row .label {
+  width: 60px;
+  color: #777;
+}
+
+.meta-row .val {
+  color: #333;
+  line-height: 1.5;
+}
+
+/* 옵션 선택 */
+.option-select-wrap {
+  margin: 20px 0;
+}
+
+.select-group {
+  margin-bottom: 10px;
+}
+
+.select-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.select-group select {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  background-color: #fff;
+}
+
+/* 카카오 혜택 바 */
+.kakao-benefit-bar {
+  display: block;
+  border: 1.5px solid #ffcc00;
+  padding: 12px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #222;
+  text-decoration: none;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+/* 버튼 세트 1 */
+.btn-group-primary {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.btn-group-primary button {
+  height: 50px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-buy {
+  flex: 1.5;
+  background-color: #55c800;
+  color: #fff;
+  border: none;
+}
+
+.btn-gift, .btn-cart-prod {
+  flex: 1;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+/* 버튼 세트 2 */
+.btn-group-secondary {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-kakao-pay {
+  flex: 1;
+  height: 46px;
+  background-color: #fee500;
+  border: none;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-kakao-ch, .btn-wish {
+  width: 46px;
+  height: 46px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-kakao-ch {
+  background: #fee500;
+  border: none;
+}
+
+.btn-wish {
+  background: #fff;
+  border: 1px solid #ccc;
+  color: #666;
+}
+/* ========== 2. 포토 리뷰 섹션 ========== */
+.photo-review-section {
+  width: 100%;
+  max-width: 860px; /* 상세 본문과 동일한 가로폭 맞춤 */
+  margin: 40px auto 0; /* 가운데 정렬 */
+  padding: 30px 0 0;
+  border-top: 1px solid #eaeaea;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.rating-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+}
+
+.btn-all-review {
+  font-size: 13px;
+  color: #888;
+  text-decoration: none;
+}
+
+.review-highlight-badge {
+  background: #f8f9fa;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.review-highlight-badge .green-txt {
+  color: #44b700;
+  font-weight: 700;
+}
+
+/* 포토 리뷰 6개 균등 가로 배열 */
+.photo-gallery-row {
+  display: flex;
+  gap: 10px;
+}
+
+.photo-gallery-row .photo-thumb {
+  flex: 1; /* 6개 이미지를 너비에 맞춰 균등 분할 */
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f2f2f2;
+}
+
+.photo-gallery-row .photo-thumb img,
+.photo-gallery-row .photo-thumb video{
+  width: 100%;
+  height: 100%
+  object-fit: cover;
+  display: block;
+}
+
+.review-policy {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 10px;
+}
+
+/* ========== 3. 탭 네비게이션 ========== */
+.detail-tab-nav {
+  display: flex;
+  width: 100%;
+  max-width: 860px; /* 가로폭 맞춤 */
+  margin: 50px auto 0; /* 가운데 정렬 */
+  border-bottom: 1px solid #ddd;
+}
+
+.detail-tab-nav .tab-btn {
+  flex: 1;
+  padding: 16px 0;
+  background: #fdfdfd;
+  border: 1px solid #ebebeb;
+  border-bottom: none;
+  font-size: 15px;
+  font-weight: 700;
+  color: #666;
+  cursor: pointer;
+}
+
+.detail-tab-nav .tab-btn.active {
+  background: #55c800;
+  color: #fff;
+  border-color: #55c800;
+}
+
+.detail-tab-nav .tab-btn .count {
+  font-size: 13px;
+  font-weight: normal;
+}
+
+/* ========== 4. 당일 배송 카드 ========== */
+.delivery-notice-card {
+  width: 100%;
+  max-width: 860px; /* 가로폭 맞춤 */
+  margin: 30px auto 0; /* 가운데 정렬 */
+  box-sizing: border-box;
+  background: #f8f9f8;
+  border-radius: 16px;
+  padding: 24px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delivery-badge-tag {
+  display: inline-block;
+  background: #55c800;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.notice-desc h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.notice-desc ul {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.6;
+}
+
+.search-delivery-zone {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 2px solid #55c800;
+  border-radius: 30px;
+  padding: 6px 14px;
+  width: 240px;
+}
+
+.search-delivery-zone input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.search-delivery-zone button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+/* ========== 상품 상세 설명 통이미지 ========== */
+.product-detail-content {
+  width: 100%;
+  max-width: 860px; /* 상단 내용과 맞출 최적 너비 (필요에 따라 1000px 등으로 조절) */
+  margin: 50px auto 0; /* auto로 좌우 가운데 정렬 */
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.product-detail-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

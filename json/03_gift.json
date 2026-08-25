@@ -1,0 +1,16 @@
+[
+  {
+    "name": "선물 기획 메인",
+    "main_img": "img/03_gift/gift01.png"
+  },
+  {
+    "name": "풍성한 마음 담아",
+    "main_img": "img/03_gift/gift02.webp",
+    "price": 235000
+  },
+  {
+    "name": "마담주의 감사의 선물\n(ver.국내산 애플망고)",
+    "main_img": "img/03_gift/gift03.webp",
+    "price": 159000
+  }
+]
