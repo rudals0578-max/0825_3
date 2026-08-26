@@ -18,7 +18,7 @@
 
     <!-- 정중앙 로고 -->
     <div class="header-center">
-      <a href="#" class="logo">
+      <a href="index.html" target="_self" class="logo">
         <img src="img/05_logo/logo.png" alt="마담주 로고" />
       </a>
     </div>
@@ -27,9 +27,9 @@
     <div class="header-right">
       <div class="top-row">
         <span class="badge-event">신규회원 5,000원 지급!</span>
-        <a href="#">회원가입</a>
+        <a href="sub.html" target="_self">회원가입</a>
         <span>|</span>
-        <a href="#">로그인</a>
+        <a href="sub.html" target="_self">로그인</a>
       </div>
       <div class="bottom-row">
         <div class="search-box">
@@ -37,7 +37,7 @@
           <input type="text" placeholder="갈치조림" />
           <button type="button" class="btn-search">🔍</button>
         </div>
-        <a href="#" class="btn-cart">🛒</a>
+        <a href="sub.html" target="_self" class="btn-cart">🛒</a>
       </div>
     </div>
   </div>
@@ -46,11 +46,11 @@
   <nav class="gnb-wrap">
     <span class="btn-hamburger">☰</span>
     <ul class="gnb-menu">
-      <li><a href="#">마담주선물</a></li>
-      <li><a href="#">마켓</a></li>
-      <li><a href="#">특가</a></li>
-      <li><a href="#">정육/수산</a></li>
-      <li><a href="#">기업/단체</a></li>
+      <li><a href="sub.html" target="_self">마담주선물</a></li>
+      <li><a href="sub.html" target="_self">마켓</a></li>
+      <li><a href="sub.html" target="_self">특가</a></li>
+      <li><a href="sub.html" target="_self">정육/수산</a></li>
+      <li><a href="sub.html" target="_self">기업/단체</a></li>
     </ul>
   </nav>
 </header>
@@ -58,7 +58,7 @@
   <!-- [2] 메인 슬라이더 배너 -->
 <section class="slider-section">
   <div class="slider-container">
-    <a href="#" class="slider-link">
+    <a href="sub.html" target="_self" class="slider-link">
       <img src="img/00_banner/slide01.png" alt="메인 배너" class="slider-banner-img" />
     </a>
     <div class="slider-dots">
@@ -73,27 +73,40 @@
   <main class="container">
 
     <!-- 섹션 1: 프리미엄 과일 선물 -->
-    <section>
-      <div class="section-header">
+<section>
+    <div class="section-header">
         <p class="sub-tit">마음을 전하는 선물 🎁</p>
         <h3 class="main-tit">프리미엄 과일 선물</h3>
-        <a href="#" class="more-btn">전체보기 &gt;</a>
-      </div>
-      <div class="grid-4" id="section-premium"></div>
-    </section>
+        <a href="sub.html" target="_self" class="more-btn">전체보기 &gt;</a>
+    </div>
+
+<div class="slider-wrap">
+    <button class="slide-btn prev" id="premium-prev">
+        &lt;
+    </button>
+        <!-- 화면에 보이는 영역 -->
+    <div class="slider-window">
+        <!-- 실제로 움직이는 상품 영역 -->
+        <div class="slider-track" id="section-premium"></div>
+    </div>
+    <button class="slide-btn next" id="premium-next">
+        &gt;
+    </button>
+</div>
+</section>
 
     <!-- 섹션 2: 새로 들어온 제철 먹거리 -->
     <section>
       <div class="section-header">
         <p class="sub-tit">지금이 가장 맛있어요!</p>
         <h3 class="main-tit">새로 들어온 제철 먹거리</h3>
-        <a href="#" class="more-btn">전체보기 &gt;</a>
+        <a href="sub.html" target="_self" class="more-btn">전체보기 &gt;</a>
       </div>
       <div class="grid-4" id="section-new"></div>
     </section>
 
     <!-- 중간 프로모션 띠배너 -->
-    <a href="#" class="promo-banner">
+    <a href="sub.html" target="_self" class="promo-banner">
       <img src="img/00_banner/mid_banner.png" alt="중간 프로모션 기획전 배너" />
     </a>
 
@@ -122,7 +135,7 @@
 
     <!-- 카카오톡 플러스친구 추가 배너 -->
     <div class="kakao-banner-wrap">
-      <a href="#" class="kakao-banner-link">
+      <a href="sub.html" target="_self" class="kakao-banner-link">
         <img src="img/00_banner/kakao_banner.png" alt="마담주 카카오톡 채널 추가 배너" />
       </a>
     </div>
@@ -136,10 +149,10 @@
       <div class="footer-left">
         <div class="footer-cs">고객센터 1544-0000 (평일 10:00 ~ 17:00 / 점심 12:00 ~ 13:00)</div>
         <div class="footer-links">
-          <a href="#">회사소개</a>
-          <a href="#">이용약관</a>
-          <a href="#"><strong>개인정보처리방침</strong></a>
-          <a href="#">이용안내</a>
+          <a href="sub.html" target="_self">회사소개</a>
+          <a href="sub.html" target="_self">이용약관</a>
+          <a href="sub.html" target="_self"><strong>개인정보처리방침</strong></a>
+          <a href="sub.html" target="_self">이용안내</a>
         </div>
       </div>
 
@@ -157,12 +170,13 @@
   </footer>
 
   <!-- ========== 비동기 데이터 렌더링 스크립트 ========== -->
-<script src="js/main.js"> </script>
+<!-- <script src="js/main.js"> </script> 
 <script src="js/premium.js"> </script>
 <script src="js/new.js"> </script>
 <script src="js/gift.js"> </script>
-<script src="js/special.js"> </script>
+<script src="js/special.js"> </script>-->
 
+<script type="module" src="js/main.js"></script>
 </body>
 
 </html>

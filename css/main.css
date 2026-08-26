@@ -61,6 +61,71 @@
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
+/* 섹션 1 상품 슬라이드 */
+/* 전체 슬라이드 영역 */
+.slider-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* 상품이 보이는 창 */
+.slider-window {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* 실제로 움직이는 상품 줄 */
+.slider-track {
+  display: flex;
+  gap: 20px;
+
+  transition: transform 0.6s ease;
+}
+
+/* 상품 카드 */
+.slider-track .card-4 {
+  flex: 0 0 calc((100% - 60px) / 4);
+}
+
+/* 좌우 버튼 */
+.slide-btn {
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid #ddd;
+  border-radius: 50%;
+
+  background-color: #fff;
+
+  cursor: pointer;
+
+  font-size: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 10;
+
+  flex-shrink: 0;
+}
+
+/* 왼쪽 버튼 */
+.slide-btn.prev {
+  margin-right: 15px;
+}
+
+/* 오른쪽 버튼 */
+.slide-btn.next {
+  margin-left: 15px;
+}
+
+/* 마우스를 올렸을 때 */
+.slide-btn:hover {
+  background-color: #f5f5f5;
+}
 
 /* 중간 프로모션 띠배너 */
 .promo-banner {

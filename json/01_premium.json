@@ -7,7 +7,8 @@
     "discount_rate": 10,
     "badge_red": "기획세트",
     "is_sale": true,
-    "main_img": "img/01_premium/pre01.webp"
+    "main_img": "img/01_premium/pre01.webp",
+    "hover_img": "img/01_premium/pre01_hover.webp"
   },
   {
     "id": 2,
@@ -17,7 +18,8 @@
     "discount_rate": null,
     "badge_red": null,
     "is_sale": false,
-    "main_img": "img/01_premium/pre02.webp"
+    "main_img": "img/01_premium/pre02.webp",
+    "hover_img": "img/01_premium/pre02_hover.webp"
   },
   {
     "id": 3,
@@ -27,7 +29,8 @@
     "discount_rate": null,
     "badge_red": null,
     "is_sale": false,
-    "main_img": "img/01_premium/pre03.webp"
+    "main_img": "img/01_premium/pre03.webp",
+    "hover_img": "img/01_premium/pre03_hover.webp"
   },
   {
     "id": 4,
@@ -37,6 +40,51 @@
     "discount_rate": null,
     "badge_red": null,
     "is_sale": false,
-    "main_img": "img/01_premium/pre04.webp"
+    "main_img": "img/01_premium/pre04.webp",
+    "hover_img": "img/01_premium/pre04_hover.webp"
+  },
+  {
+  "id": 5,
+  "name": "마담주의 다복 (ver.복숭아)",
+  "price": 130500,
+  "original_price": 145000,
+  "discount_rate": 10,
+  "badge_red": "기획세트",
+  "is_sale": true,
+  "main_img": "img/01_premium/pre05.webp",
+  "hover_img": "img/01_premium/pre05_hover.webp"
+  },
+  {
+  "id": 6,
+  "name": "망고 피치 선물세트",
+  "price": 109000,
+  "original_price": null,
+  "discount_rate": null,
+  "badge_red": null,
+  "is_sale": false,
+  "main_img": "img/01_premium/pre06.webp",
+  "hover_img": "img/01_premium/pre06_hover.webp"
+  },
+  {
+  "id": 7,
+  "name": "환상의 하모니 선물세트",
+  "price": 105000,
+  "original_price": null,
+  "discount_rate": null,
+  "badge_red": null,
+  "is_sale": false,
+  "main_img": "img/01_premium/pre07.webp",
+  "hover_img": "img/01_premium/pre07_hover.webp"
+  },
+  {
+  "id": 8,
+  "name": "풍성한 마음 담아",
+  "price": 235000,
+  "original_price": null,
+  "discount_rate": null,
+  "badge_red": null,
+  "is_sale": false,
+  "main_img": "img/01_premium/pre08.webp",
+  "hover_img": "img/01_premium/pre08_hover.webp"
   }
 ]
